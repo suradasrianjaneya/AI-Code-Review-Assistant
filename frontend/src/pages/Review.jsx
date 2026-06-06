@@ -93,7 +93,7 @@ function Review() {
         
         try {
             const response = await axios.post(
-                "http://localhost:5000/api/review/fix",
+                "https://ai-code-review-assistant-o927.onrender.com/api/review/fix",
                 { language: selectedLanguage, code },
                 { headers: { Authorization: `Bearer ${token}` } }
             );
@@ -149,7 +149,7 @@ function Review() {
         const apiCall = async () => {
             try {
                 const response = await axios.post(
-                    "http://localhost:5000/api/review/upload",
+                    "https://ai-code-review-assistant-o927.onrender.com/api/review/upload",
                     formData,
                     {
                         headers: {
@@ -199,7 +199,7 @@ function Review() {
         const apiCall = async () => {
             try {
                 const response = await axios.post(
-                    "http://localhost:5000/api/review", 
+                    "https://ai-code-review-assistant-o927.onrender.com/api/review", 
                     { language: selectedLanguage, code },
                     { headers: { Authorization: `Bearer ${token}` } }
                 );

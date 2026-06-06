@@ -24,7 +24,7 @@ function History() {
       }
 
       try {
-        const response = await axios.get("http://localhost:5000/api/reviews/history", {
+        const response = await axios.get("https://ai-code-review-assistant-o927.onrender.com/api/reviews/history", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
